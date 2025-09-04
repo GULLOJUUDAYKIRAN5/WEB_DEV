@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<!-- 
+  TODO
+1. By changing only the display property of the CSS make all 3 squares line up horizontally like in goal1 image.
+2. Change only the display property to make all 3 squares line up vertically like in goal2 image. 
+-->
+
+<head>
+  <title>CSS Display Property Example</title>
+  <style>
+   #green{
+    width: 200px;
+    height:200px;
+    background-color: green;
+    display: inline-block;
+   }
+   #yellow{
+    width:200px;
+    height:200px;
+    background-color: yellow;
+    display:inline-block;
+   }
+   #yellow>img{
+    border-radius: 50%;
+    width:100px;
+    height:100px;
+    padding-left:30px;
+   }
+   #pink{
+    width:200px;
+    height:200px;
+    background-color: pink;
+    display:inline-block;
+   }
+  </style>
+</head>
+
+
+<body>
+  <h1>CSS Display Property</h1>
+  <div id="green">
+    <p>this is green</p></div>
+  <div id="yellow">
+    <p>this is yellow </p>
+    <img src="india.jpeg">
+  </div>
+  <div id="pink">
+    <p>this is pink</p>
+  </div>
+  
+</body>
+
+</html>

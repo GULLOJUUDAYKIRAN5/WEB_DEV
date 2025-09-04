@@ -1,0 +1,16 @@
+/* Don't change the existing CSS. */
+#outer-box
+{
+   background-color: pink;
+}
+.box {
+    background-color: blue;
+    color:yellow;
+    padding:10px;
+  }
+.white-text{
+    color:white;
+}
+.inner-box{
+    background-color: red;
+}
